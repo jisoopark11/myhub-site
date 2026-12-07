@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>myhub 개인정보처리방침</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .sub { color: #666; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 32px; }
+  code { background: #f3f3f3; padding: 1px 4px; border-radius: 3px; font-size: 0.9em; }
+  footer { margin-top: 48px; font-size: 0.9rem; color: #666; border-top: 1px solid #ddd; padding-top: 16px; }
+  a { color: #2a5bd7; }
+</style>
+</head>
+<body>
+<h1>개인정보처리방침</h1>
+<p class="sub">myhub · 시행일 2026년 12월 7일</p>
+
+<h2>1. 누가 쓰나요</h2>
+<p>myhub는 개발자 본인 한 사람만 쓰는 개인용 앱입니다. 다른 사람의 Google 계정을 연결하지 않으며, 일반 사용자에게 서비스를 제공하지 않습니다.</p>
+
+<h2>2. 받는 Google 데이터와 권한</h2>
+<ul>
+  <li><code>calendar.calendarlist.readonly</code>: 캘린더 목록(이름, 색, 시간대, 권한)을 읽어, 허브에서 볼 캘린더를 고르는 데 씁니다.</li>
+  <li><code>calendar.events</code>: 고른 캘린더의 일정(제목, 시간, 장소, 메모, 반복 규칙 등)을 읽어 허브 화면에 보여 주고, 사용자가 허브에서 만들거나 고친 일정을 본인 캘린더에 씁니다.</li>
+  <li><code>spreadsheets</code>: 본인이 지정한 소비 기록 시트 하나를 읽고, 허브에서 입력한 지출을 그 시트에 추가하거나 고칩니다.</li>
+</ul>
+<p>이메일 주소, 프로필, 연락처 등 위 목적에 필요하지 않은 정보는 요청하지 않습니다.</p>
+
+<h2>3. 어디에 저장하나요</h2>
+<ul>
+  <li>받은 일정·시트 내용은 화면을 빠르게 보여 주기 위한 사본으로, 개발자 본인의 Mac mini 안의 데이터베이스에만 저장합니다. 원본은 계속 Google에 있습니다.</li>
+  <li>Google 로그인 토큰(refresh token)과 앱 비밀값은 Mac mini의 macOS 키체인에만 저장합니다.</li>
+  <li>외부 서버나 클라우드 저장소로 보내지 않습니다. 백업은 같은 Mac mini 안에만 둡니다.</li>
+</ul>
+
+<h2>4. 공유와 판매</h2>
+<p>Google 사용자 데이터를 제3자에게 판매하거나 공유하거나 전송하지 않으며, 광고·마케팅에 쓰지 않습니다. AI·머신러닝 모델 학습에도 쓰지 않습니다.</p>
+<p>myhub가 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 방식은 제한된 사용 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+
+<h2>5. 보관 기간과 삭제</h2>
+<ul>
+  <li>허브 설정에서 Google 연결을 끊으면 Google에 토큰 폐기를 요청하고 키체인의 토큰을 지웁니다.</li>
+  <li>저장된 사본은 본인이 Mac mini에서 직접 지울 수 있고, 백업은 14일이 지나면 자동으로 지워집니다.</li>
+  <li><a href="https://myaccount.google.com/permissions">Google 계정의 서드 파티 액세스 설정</a>에서 언제든 myhub의 권한을 취소할 수 있습니다.</li>
+</ul>
+
+<h2>6. 보안</h2>
+<p>허브는 Mac mini의 로컬 주소에서만 실행되고, 개인 사설망(Tailscale)에 로그인한 본인 기기에서만 접속할 수 있습니다. Mac mini 디스크는 FileVault로 암호화되어 있습니다.</p>
+
+<h2>7. 변경과 문의</h2>
+<p>이 방침이 바뀌면 이 페이지를 고치고 시행일을 새로 적습니다. 문의는 <a href="https://github.com/jisoopark11">github.com/jisoopark11</a>로 해 주세요.</p>
+
+<footer>
+  <a href="index.html">myhub 홈</a>
+</footer>
+</body>
+</html>
